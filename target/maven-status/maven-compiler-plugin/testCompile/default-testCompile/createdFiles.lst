@@ -1,0 +1,10 @@
+Utilities\ExcelReader.class
+pages_test\RegistrationPageTest.class
+pages_test\LoginPageTest.class
+Utilities\ExcelUtility.class
+pages_test\BaseClassOfPageTest.class
+Utilities\Retry.class
+Utilities\DataProviders.class
+pages_test\HomePageTest.class
+Utilities\ExtentReportManager.class
+Utilities\TestTransformer.class

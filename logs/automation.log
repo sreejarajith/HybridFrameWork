@@ -1,0 +1,38 @@
+2026-12-03 18:45:56.900 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 18:45:56.918 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 18:45:58.876 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 18:45:59.161 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 18:46:02.367 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 18:46:02.655 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 20:14:09.638 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 20:14:09.643 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 20:14:09.644 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 20:14:15.799 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 20:14:16.099 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 20:14:23.116 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 20:14:23.372 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 20:26:58.253 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-03 20:27:04.128 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-03 20:27:04.556 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 20:27:04.559 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 20:27:04.561 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 20:27:09.694 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 20:27:09.948 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 20:27:16.439 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 20:27:16.710 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 21:26:14.631 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 21:26:14.636 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 21:26:14.638 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 21:26:21.206 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 21:26:21.443 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 21:26:27.672 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 21:26:27.874 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-04 21:31:14.028 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-04 21:31:18.719 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-04 21:31:19.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-04 21:31:19.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-04 21:31:19.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-04 21:31:24.047 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-04 21:31:24.260 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-04 21:31:30.763 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-04 21:31:30.962 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login

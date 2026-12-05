@@ -1,0 +1,45 @@
+2026-12-01 10:45:49.977 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-01 10:50:31.770 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-01 10:51:36.664 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-01 10:53:32.629 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-01 13:46:28.477 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-01 15:53:27.005 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-01 15:53:31.516 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-01 16:15:50.496 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-01 16:15:56.522 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-02 17:28:33.754 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-02 17:28:38.685 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-03 16:45:43.840 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-03 16:45:47.416 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-03 16:49:45.885 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-03 16:49:49.748 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-03 18:07:17.806 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-03 18:07:23.072 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-03 18:11:31.686 [main] INFO  pages_test.BaseClassOfPageTest - myaccount clicked
+2026-12-03 18:11:31.793 [main] INFO  pages_test.BaseClassOfPageTest - Register clicked
+2026-12-03 18:13:05.388 [main] INFO  pages_test.BaseClassOfPageTest - myaccount clicked
+2026-12-03 18:13:05.514 [main] INFO  pages_test.BaseClassOfPageTest - Register clicked
+2026-12-03 18:19:17.837 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 18:19:17.851 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 18:19:17.851 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 18:23:38.293 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 18:23:38.302 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 18:23:38.310 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 18:24:14.225 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 18:31:38.425 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 18:31:38.439 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 18:31:38.441 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 18:32:35.094 [main] INFO  pages_test.BaseClassOfPageTest - registration details ...
+2026-12-03 18:32:39.514 [main] INFO  pages_test.BaseClassOfPageTest - Validation Started
+2026-12-03 18:33:59.625 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 18:42:45.711 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 18:42:45.723 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 18:42:45.727 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 18:44:56.610 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-12-03 18:44:56.619 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-12-03 18:44:56.619 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2026-12-03 18:44:58.637 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 18:44:58.907 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 18:45:02.101 [main] INFO  pages_test.BaseClassOfPageTest - enter email for login
+2026-12-03 18:45:02.338 [main] INFO  pages_test.BaseClassOfPageTest - enter password for login
+2026-12-03 18:45:56.883 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
